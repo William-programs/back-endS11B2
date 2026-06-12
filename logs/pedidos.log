@@ -1,0 +1,13 @@
+{"level":"info","message":{"ip":"::1","metodo":"POST","rota":"/pedidos","servico":"Pedidos Service"},"timestamp":"2026-06-12T12:54:14.473Z"}
+{"level":"warn","message":"Acesso negado: token não enviado","timestamp":"2026-06-12T12:54:14.476Z"}
+{"level":"info","message":{"ip":"::1","metodo":"POST","rota":"/pedidos","servico":"Pedidos Service"},"timestamp":"2026-06-12T12:55:32.711Z"}
+{"level":"info","message":{"mensagem":"Pedido criado","pedido":{"id":2,"status":"Pedido recebido","usuarioId":2}},"timestamp":"2026-06-12T12:55:32.715Z"}
+{"level":"info","message":{"ip":"::1","metodo":"POST","rota":"/pedidos","servico":"Pedidos Service"},"timestamp":"2026-06-12T12:55:52.039Z"}
+{"level":"info","message":{"mensagem":"Pedido criado","pedido":{"id":3,"produto":"Mouse Gamer","quantidade":2,"status":"Pedido recebido","usuarioId":2}},"timestamp":"2026-06-12T12:55:52.051Z"}
+{"level":"info","message":{"ip":"::1","metodo":"GET","rota":"/pedidos/me","servico":"Pedidos Service"},"timestamp":"2026-06-12T12:56:34.052Z"}
+{"level":"warn","message":"Acesso negado: token não enviado","timestamp":"2026-06-12T12:56:34.052Z"}
+{"level":"info","message":{"ip":"::1","metodo":"GET","rota":"/pedidos/me","servico":"Pedidos Service"},"timestamp":"2026-06-12T12:57:02.821Z"}
+{"level":"warn","message":"Token inválido ou expirado","timestamp":"2026-06-12T12:57:02.821Z"}
+{"level":"info","message":{"ip":"::1","metodo":"GET","rota":"/pedidos/comunicacao-segura","servico":"Pedidos Service"},"timestamp":"2026-06-12T12:57:16.882Z"}
+{"level":"warn","message":"Token inválido ou expirado","timestamp":"2026-06-12T12:57:16.883Z"}
+{"level":"info","message":{"ip":"::1","metodo":"GET","rota":"/pedidos/comunicacao-segura","servico":"Pedidos Service"},"timestamp":"2026-06-12T12:58:50.094Z"}

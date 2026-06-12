@@ -1,0 +1,4 @@
+{"level":"info","message":{"ip":"::1","metodo":"POST","rota":"/login","servico":"Auth Service"},"timestamp":"2026-06-12T12:52:20.330Z"}
+{"level":"warn","message":{"mensagem":"Tentativa de login inválida"},"timestamp":"2026-06-12T12:52:20.335Z"}
+{"level":"info","message":{"ip":"::1","metodo":"POST","rota":"/login","servico":"Auth Service"},"timestamp":"2026-06-12T12:52:36.921Z"}
+{"level":"info","message":{"mensagem":"Login realizado com sucesso","role":"cliente","usuario":"cliente@email.com"},"timestamp":"2026-06-12T12:52:36.929Z"}
